@@ -1,1 +1,1 @@
-# demo_ai
+gemini_ai_project
